@@ -5867,8 +5867,957 @@
                                 ou localisation) qui ont une image, hors évènements, avec leur
                                 titre, une image et leurs types.</p>
                         </note>
-                        <idno type="institution">https://commons.wikimedia.org/wiki/Category:Art_Gallery_of_Windsor</idno>
-                        <idno type="collection">https://commons.wikimedia.org/wiki/Category:Collections_of_the_Art_Gallery_of_Windsor</idno>
+                        <idno type="institution"
+                            >https://commons.wikimedia.org/wiki/Category:Art_Gallery_of_Windsor</idno>
+                        <idno type="collection"
+                            >https://commons.wikimedia.org/wiki/Category:Collections_of_the_Art_Gallery_of_Windsor</idno>
+                    </dissemination>
+                </wikimedia>
+            </org>
+            <org xml:id="muse1267">
+                <orgName xml:lang="en">The Friends Of Algonquin Park (Algonquin Logging
+                    Museum)</orgName>
+                <orgType>museum</orgType>
+                <fields>
+                    <field>history</field>
+                </fields>
+                <address>
+                    <street><num>(Box 248)</num>Unorganized South Nipissing District</street>
+                    <settlement>Whitney</settlement>
+                    <postCode>K0J 2M0</postCode>
+                    <region>Northeast</region>
+                    <country>Canada</country>
+                </address>
+                <demographics/>
+                <accessibility>
+                    <admission>free</admission>
+                </accessibility>
+                <online/>
+                <desc xml:lang="en" type="collections" when="2026-11">
+                    <p>The Algonquin Logging Museum presents the history of logging from the early
+                        square timber days to modern forestry management. The reception building
+                        features a diorama and exhibits on the park's logging history and modern
+                        forestry, as well as a theatre showing a short video on the logging history
+                        of the Algonquin area. The visit continues along the Algonquin Logging
+                        Museum Trail, whose outdoor exhibits remain accessible to park visitors
+                        year-round.</p>
+                    <idno>https://www.algonquinpark.on.ca/visit/locations/algonquin-logging-museum.php</idno>
+                </desc>
+                <desc xml:lang="fr" type="collections" when="2026-11">
+                    <p>Le musée présente l'histoire de l'exploitation forestière, des débuts du
+                        commerce du bois équarri jusqu'à l'aménagement forestier moderne. Le
+                        bâtiment d'accueil comprend un diorama et des expositions sur l'histoire
+                        forestière du parc et la foresterie contemporaine, ainsi qu'une salle de
+                        projection où est présentée une courte vidéo sur l'histoire de
+                        l'exploitation forestière dans la région d'Algonquin. La visite se poursuit
+                        le long du sentier du musée, dont les expositions extérieures restent
+                        accessibles en tout temps aux visiteur·euses du parc.</p>
+                    <idno>https://www.algonquinpark.on.ca/visit/locations/algonquin-logging-museum.php</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-11-29">
+                    <p>The Algonquin Logging Museum does not offer its collection online. Its
+                        website provides no information on the copyright status of the collection,
+                        nor on the conditions for reproducing or reusing images of its objects. The
+                        site displays only a general copyright notice in the name of The Friends of
+                        Algonquin Park, which applies to the website content.</p>
+                    <idno>https://www.algonquinpark.on.ca/visit/locations/algonquin-logging-museum.php</idno>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-11-29">
+                    <p>Le musée ne propose pas sa collection en ligne. Son site ne donne aucune
+                        information sur le statut juridique de la collection, ni sur les conditions
+                        de reproduction ou de réutilisation des images de ses objets. Le site
+                        affiche seulement une mention générale de droit d'auteur au nom de The
+                        Friends of Algonquin Park, qui porte sur le contenu du site web.</p>
+                    <idno>https://www.algonquinpark.on.ca/visit/locations/algonquin-logging-museum.php</idno>
+                </desc>
+                <availability when="2026-11">
+                    <scope>Les données ne sont pas éligibles</scope>
+                    <dissemination type="collectionsOnline">
+                        <volume>0</volume>
+                    </dissemination>
+                    <dissemination type="openData">
+                        <note>
+                            <p>Aucun jeu de données ouvert identifié à ce jour</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="api">
+                        <note>
+                            <p>pas d'API identifiée à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="flickrCommons">
+                        <note>
+                            <p>Aucune présence sur FlickrCommons</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="iiif">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Pas de manifeste IIIF identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="git">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Aucun dépôt GitHub institutionnel identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="artefactsCanada">
+                        <volume>0</volume>
+                    </dissemination>
+                </availability>
+                <wikimedia>
+                    <note>
+                        <p>Institution non identifiée sur Wikidata</p>
+                    </note>
+                </wikimedia>
+            </org>
+            <org xml:id="muse1273">
+                <orgName xml:lang="en">The Muse (Lake Of The Woods Museum + The Dougles Family Art
+                    Centre)</orgName>
+                <orgType>museum</orgType>
+                <fields>
+                    <field>history</field>
+                    <field>social and community studies</field>
+                </fields>
+                <address>
+                    <street><num>(Po Box 497) 300</num>Main Street South</street>
+                    <settlement>Kenora</settlement>
+                    <postCode>P9N 3X5</postCode>
+                    <region>Northwest</region>
+                    <country>Canada</country>
+                </address>
+                <demographics/>
+                <accessibility>
+                    <admission>paid</admission>
+                </accessibility>
+                <online>
+                    <exhibitions>https://themusekenora.ca/exhibitions/</exhibitions>
+                </online>
+                <desc xml:lang="en" type="collections" when="2026-11">
+                    <p>Since its founding in 1964, the Lake of the Woods Museum has collected
+                        artifacts illustrating the history of the Kenora area. Its founding core is
+                        a donation of more than 300 items from former Indian agent Captain Frank
+                        Edwards. The collection now exceeds 25,000 items, including First Nations
+                        and fur trade artifacts, household goods, Rat Portage souvenirs, natural
+                        history specimens, minerals, textiles, industrial and business items,
+                        navigational gear and models. The museum also holds archives (photographs,
+                        maps, journals, correspondence, business records and memoirs) related to the
+                        history of Kenora and the surrounding area.</p>
+                    <idno>https://themusekenora.ca/collection-and-research/museum-collection-archives/</idno>
+                </desc>
+                <desc xml:lang="fr" type="collections" when="2026-11">
+                    <p>Depuis sa fondation en 1964, le musée rassemble des artefacts qui illustrent
+                        l'histoire de la région de Kenora. Le noyau fondateur de la collection est
+                        un don de plus de 300 objets de l'ancien agent des Affaires indiennes, le
+                        capitaine Frank Edwards. La collection compte aujourd'hui plus de 25 000
+                        objets, notamment des artefacts des Premières Nations et de la traite des
+                        fourrures, des objets domestiques, des souvenirs de Rat Portage (ancien nom
+                        de Kenora), des spécimens d'histoire naturelle, des minéraux, des textiles,
+                        des objets industriels et commerciaux, du matériel de navigation et des
+                        maquettes. Le musée conserve aussi des archives (photographies, cartes,
+                        journaux personnels, correspondance, documents d'entreprises et mémoires)
+                        liées à l'histoire de Kenora et de sa région.</p>
+                    <idno>https://themusekenora.ca/collection-and-research/museum-collection-archives/</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-11-29">
+                    <p>The Lake of the Woods Museum does not offer its collection online.
+                        Reproduction of photographs from its collection is governed by a Photo
+                        Reproduction Policy adopted by the City of Kenora (By-Law 153-2020, Policy
+                        LOWM-01-03, October 20, 2020). The museum decides which photographs may be
+                        reproduced, and the purchase of a reproduction does not include reproduction
+                        rights. Permission to publish must be specifically obtained, is
+                        non-exclusive, is granted for a one-time use and does not transfer copyright
+                        to the requester. Photographs must be credited to the museum and, where
+                        known, to the original photographer. They may not be altered in ways that
+                        affect their historical or artistic integrity, nor incorporated into another
+                        repository without written permission, and researchers may not photograph
+                        them with their own equipment. A digital image costs $15, plus a publication
+                        fee of $10 per image per use (waived for non-profit or educational use and
+                        for local media) or $50 per image for advertising and commercial
+                        products.</p>
+                    <idno>https://listview.kenora.ca/Files/City%20Policy%20Manual/The%20Muse/LOWM-01-03%20Photo%20Reproduction%20Policy.pdf</idno>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-11-29">
+                    <p>Le Musée du lac des Bois ne propose pas sa collection en ligne. La
+                        reproduction des photographies de sa collection est encadrée par une
+                        politique de reproduction photographique adoptée par la Ville de Kenora
+                        (règlement 153-2020, politique LOWM-01-03, 20 octobre 2020). Le musée décide
+                        des photographies qui peuvent être reproduites, et l'achat d'une
+                        reproduction n'inclut pas les droits de reproduction. L'autorisation de
+                        publier doit être obtenue expressément. Elle est non exclusive, accordée
+                        pour un usage unique et ne transfère pas le droit d'auteur au demandeur ou à
+                        la demanderesse. Les photographies doivent être créditées au musée et, si on
+                        le connaît, au photographe d'origine. Elles ne peuvent être modifiées d'une
+                        manière qui porte atteinte à leur intégrité historique ou artistique, ni
+                        intégrées à un autre fonds sans autorisation écrite, et les chercheur·euses
+                        ne peuvent pas les photographier avec leur propre équipement. Une image
+                        numérique coûte 15 $, auxquels s'ajoutent des frais de publication de 10 $
+                        par image et par usage (supprimés pour un usage non lucratif ou éducatif et
+                        pour les médias locaux), ou de 50 $ par image pour la publicité et les
+                        produits commerciaux.</p>
+                    <idno>https://listview.kenora.ca/Files/City%20Policy%20Manual/The%20Muse/LOWM-01-03%20Photo%20Reproduction%20Policy.pdf</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-11">
+                    <p>The Lake of the Woods Museum does not offer its collection online.
+                        Reproduction of photographs from its collection is governed by a Photo
+                        Reproduction Policy adopted by the City of Kenora (By-Law 153-2020, Policy
+                        LOWM-01-03, October 20, 2020). The museum decides which photographs may be
+                        reproduced, and the purchase of a reproduction does not include reproduction
+                        rights. Permission to publish must be specifically obtained, is
+                        non-exclusive, is granted for a one-time use and does not transfer copyright
+                        to the requester. Photographs must be credited to the museum and, where
+                        known, to the original photographer. They may not be altered in ways that
+                        affect their historical or artistic integrity, nor incorporated into another
+                        repository without written permission, and researchers may not photograph
+                        them with their own equipment.</p>
+                    <idno>https://listview.kenora.ca/Files/City%20Policy%20Manual/The%20Muse/LOWM-01-03%20Photo%20Reproduction%20Policy.pdf</idno>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-11">
+                    <p>Le Musée du lac des Bois ne propose pas sa collection en ligne. La
+                        reproduction des photographies de sa collection semble encadrer par une
+                        politique de reproduction photographique adoptée par la Ville de Kenora
+                        (règlement 153-2020, politique LOWM-01-03, 20 octobre 2020). Le musée décide
+                        des photographies qui peuvent être reproduites, et l'achat d'une
+                        reproduction n'inclut pas les droits de reproduction. L'autorisation de
+                        publier doit être obtenue expressément. Elle est non exclusive, accordée
+                        pour un usage unique et ne transfère pas le droit d'auteur au demandeur ou à
+                        la demanderesse. Les photographies doivent être créditées au musée et, si on
+                        le connaît, au photographe d'origine. Elles ne peuvent être modifiées d'une
+                        manière qui porte atteinte à leur intégrité historique ou artistique, ni
+                        intégrées à un autre fonds sans autorisation écrite, et les chercheur·euses
+                        ne peuvent pas les photographier avec leur propre équipement.</p>
+                    <idno>https://listview.kenora.ca/Files/City%20Policy%20Manual/The%20Muse/LOWM-01-03%20Photo%20Reproduction%20Policy.pdf</idno>
+                </desc>
+                <availability when="2026-11">
+                    <scope>Les données ne sont pas éligibles</scope>
+                    <dissemination type="collectionsOnline">
+                        <volume>4028</volume>
+                        <idno>https://awe-ais.axiellhosting.com/results</idno>
+                    </dissemination>
+                    <dissemination type="openData">
+                        <note>
+                            <p>Aucun jeu de données ouvert identifié à ce jour</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="api">
+                        <note>
+                            <p>pas d'API identifiée à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="flickrCommons">
+                        <note>
+                            <p>Aucune présence sur FlickrCommons</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="iiif">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Pas de manifeste IIIF identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="git">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Aucun dépôt GitHub institutionnel identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="artefactsCanada">
+                        <volume>0</volume>
+                    </dissemination>
+                </availability>
+                <wikimedia>
+                    <note>
+                        <p>Institution identifiée sur Wikidata</p>
+                    </note>
+                    <idno type="institution">https://www.wikidata.org/wiki/Q113611996</idno>
+                    <dissemination type="wikidata" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>Requête SPARQL sur Wikidata pour voir le nombre d'œuvres (musée ou
+                                localisation) de la collection qui ont une notice Wikidata, hors
+                                évènements.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="wikimedia" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>requête SPARQL sur Wikidata listant toutes les œuvres du musée (musée
+                                ou localisation) qui ont une image, hors évènements, avec leur
+                                titre, une image et leurs types.</p>
+                        </note>
+                    </dissemination>
+                </wikimedia>
+            </org>
+            <org xml:id="muse1251">
+                <orgName xml:lang="en">Thunder Bay Museum</orgName>
+                <orgType>museum</orgType>
+                <fields>
+                    <field>history</field>
+                </fields>
+                <address>
+                    <street><num>425</num>Donald St E</street>
+                    <settlement>Thunder Bay</settlement>
+                    <postCode>P7E 5V1</postCode>
+                    <region>Northwest</region>
+                    <country>Canada</country>
+                </address>
+                <demographics/>
+                <accessibility>
+                    <admission>paid</admission>
+                </accessibility>
+                <online>
+                    <exhibitions>https://www.thunderbaymuseum.com/exhibits/virtual-exhibits/</exhibitions>
+                </online>
+                <desc xml:lang="en" type="collections" when="2026-11">
+                    <p>The Thunder Bay Museum, operated by The Thunder Bay Historical Museum
+                        Society, holds a permanent collection of more than 60,000 objects, including
+                        its numbered archives collection. The collection tells the story of French
+                        and English colonization and Euro-Canadian settlement in Thunder Bay and
+                        Northwestern Ontario. It comprises history objects reflecting colonization
+                        and settlement, archaeological artifacts relating to the history of
+                        Northwestern Ontario, geological samples reflecting the history of earth
+                        sciences and mining, and more than 40,000 photographs, photographic prints
+                        and negatives. The archives include business and labour records, records of
+                        community, military, government and judicial organizations, personal papers,
+                        ethnic fonds and oral history.</p>
+                    <idno>https://www.thunderbaymuseum.com/?p=26536</idno>
+                </desc>
+                <desc xml:lang="fr" type="collections" when="2026-11">
+                    <p>Le Thunder Bay Museum, géré par The Thunder Bay Historical Museum Society,
+                        conserve une collection permanente de plus de 60 000 objets, y compris sa
+                        collection d'archives numérotées. La collection retrace l'histoire de la
+                        colonisation française et anglaise et de l'établissement euro-canadien à
+                        Thunder Bay et dans le Nord-Ouest de l'Ontario. Elle comprend des objets
+                        historiques liés à la colonisation et à l'établissement, des artefacts
+                        archéologiques relatifs à l'histoire du Nord-Ouest de l'Ontario, des
+                        échantillons géologiques qui témoignent de l'histoire des sciences de la
+                        Terre et de l'exploitation minière, ainsi que plus de 40 000 photographies,
+                        épreuves photographiques et négatifs. Les archives comprennent des documents
+                        d'entreprises et de syndicats, des fonds d'organismes communautaires,
+                        militaires, gouvernementaux et judiciaires, des papiers personnels, des
+                        fonds ethnoculturels et des témoignages d'histoire orale.</p>
+                    <idno>https://www.thunderbaymuseum.com/?p=26536</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-11-29">
+                    <p>The Thunder Bay Museum does not offer an online collection catalogue. A
+                        selection of its digitized archival photographs is offered for sale on its
+                        website, without any stated licence or terms of use. The website provides no
+                        information on the copyright status of the collection. The archives charge
+                        reproduction fees for personal, private, academic or non-profit use ($15 for
+                        a high-resolution digital scan), to which commercial publication fees are
+                        added (for example $25 for a non-profit museum or gallery and $100 for
+                        national commercial web content).</p>
+                    <idno>https://www.thunderbaymuseum.com/resources/archives/</idno>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-11-29">
+                    <p>Le Thunder Bay Museum ne propose pas de catalogue de sa collection en ligne.
+                        Une sélection de ses photographies d'archives numérisées est offerte à la
+                        vente sur son site, sans licence ni conditions d'utilisation explicites. Le
+                        site ne donne aucune information sur le statut juridique de la collection.
+                        Les archives facturent des frais de reproduction pour un usage personnel,
+                        privé, universitaire ou non lucratif (15 $ pour un scan numérique haute
+                        résolution), auxquels s'ajoutent des frais de publication commerciale (par
+                        exemple 25 $ pour un musée ou une galerie sans but lucratif et 100 $ pour un
+                        contenu web commercial national).</p>
+                    <idno>https://www.thunderbaymuseum.com/resources/archives/</idno>
+                </desc>
+                <availability when="2026-11">
+                    <scope>Les données ne sont pas éligibles</scope>
+                    <dissemination type="collectionsOnline">
+                        <volume>0</volume>
+                    </dissemination>
+                    <dissemination type="openData">
+                        <note>
+                            <p>Aucun jeu de données ouvert identifié à ce jour</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="api">
+                        <note>
+                            <p>pas d'API identifiée à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="flickrCommons">
+                        <note>
+                            <p>Aucune présence sur FlickrCommons</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="iiif">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Pas de manifeste IIIF identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="git">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Aucun dépôt GitHub institutionnel identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="artefactsCanada">
+                        <volume>0</volume>
+                    </dissemination>
+                </availability>
+                <wikimedia>
+                    <note>
+                        <p>Institution identifiée sur Wikidata</p>
+                    </note>
+                    <idno type="institution">https://www.wikidata.org/wiki/Q14875449</idno>
+                    <dissemination type="wikidata" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>Requête SPARQL sur Wikidata pour voir le nombre d'œuvres (musée ou
+                                localisation) de la collection qui ont une notice Wikidata, hors
+                                évènements.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="wikimedia" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>requête SPARQL sur Wikidata listant toutes les œuvres du musée (musée
+                                ou localisation) qui ont une image, hors évènements, avec leur
+                                titre, une image et leurs types.</p>
+                        </note>
+                    </dissemination>
+                </wikimedia>
+            </org>
+            <org xml:id="muse1279">
+                <orgName xml:lang="en">Maclaren Art Centre</orgName>
+                <orgType>museum</orgType>
+                <fields>
+                    <field>decorative arts and design</field>
+                </fields>
+                <address>
+                    <street><num>37</num>Mulcaster St</street>
+                    <settlement>Barrie</settlement>
+                    <postCode>L4M 3M2</postCode>
+                    <region>Kitchener-Waterloo-Barrie</region>
+                    <country>Canada</country>
+                </address>
+                <demographics/>
+                <accessibility>
+                    <admission>free</admission>
+                </accessibility>
+                <online>
+                    <exhibitions>https://maclarenart.com/exhibitions/upcoming-exhibitions/</exhibitions>
+                </online>
+                <desc xml:lang="en" when="2026-11" type="collections">
+                    <p>The MacLaren Art Centre's Permanent Collection comprises over 4,300 works of
+                        contemporary art, as well as a substantial study collection and an archive
+                        of vintage documentary photographs. Most of the collection is designated as
+                        Cultural Property through the Department of Canadian Heritage. The MacLaren
+                        acquires works by significant regional artists and by Canadian artists
+                        exploring issues of regional interest, with a priority on contemporary
+                        Indigenous artists, especially those from the region. The collection also
+                        includes public artworks, among them sculptures integrated into the gallery
+                        building, which was Barrie's first public library.</p>
+                    <idno>https://maclarenart.com/permanent-collection/</idno>
+                </desc>
+                <desc xml:lang="fr" when="2026-11" type="collections">
+                    <p>La collection permanente du MacLaren Art Centre compte plus de 4 300 œuvres
+                        d'art contemporain, ainsi qu'une importante collection d'étude et un fonds
+                        de photographies documentaires anciennes. La majeure partie de la collection
+                        est désignée bien culturel par le ministère du Patrimoine canadien. Le
+                        MacLaren acquiert des œuvres d'artistes régionaux importants et d'artistes
+                        canadien·nes qui abordent des enjeux d'intérêt régional, en accordant la
+                        priorité aux artistes autochtones contemporain·es, en particulier ceux et
+                        celles de la région. La collection comprend aussi des œuvres d'art public,
+                        dont des sculptures intégrées au bâtiment du musée, qui fut la première
+                        bibliothèque publique de Barrie.</p>
+                    <idno>https://maclarenart.com/permanent-collection/</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-11">
+                    <p>The MacLaren Art Centre provides no policy on the copyright status of its
+                        collection, nor on the conditions for reproducing or reusing images of its
+                        works. Images in the online collection portal are watermarked with the
+                        museum's name. Works reproduced on the website are accompanied by a credit
+                        line and a photo credit, and the site displays a general notice reserving
+                        all rights to the MacLaren Art Centre.</p>
+                    <idno>https://5160.lucideahost.com/argus/final/Portal/Default.aspx?lang=en-US</idno>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-11">
+                    <p>Le MacLaren Art Centre ne présente aucune politique sur le statut juridique
+                        de sa collection, ni sur les conditions de reproduction ou de réutilisation
+                        des images de ses œuvres. Les images du portail de collection en ligne
+                        portent un filigrane au nom du musée. Les œuvres reproduites sur le site
+                        sont accompagnées d'une mention de collection et d'un crédit photographique,
+                        et le site affiche une mention générale réservant tous les droits au
+                        MacLaren Art Centre.</p>
+                    <idno>https://5160.lucideahost.com/argus/final/Portal/Default.aspx?lang=en-US</idno>
+                </desc>
+                <availability when="2026-11">
+                    <scope>Les données ne sont pas éligibles</scope>
+                    <dissemination type="collectionsOnline">
+                        <volume>0</volume>
+                    </dissemination>
+                    <dissemination type="openData">
+                        <note>
+                            <p>Aucun jeu de données ouvert identifié à ce jour</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="api">
+                        <note>
+                            <p>pas d'API identifiée à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="flickrCommons">
+                        <note>
+                            <p>Aucune présence sur FlickrCommons</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="iiif">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Pas de manifeste IIIF identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="git">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Aucun dépôt GitHub institutionnel identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="artefactsCanada">
+                        <volume>0</volume>
+                    </dissemination>
+                </availability>
+                <wikimedia>
+                    <note>
+                        <p>Institution identifiée sur Wikidata</p>
+                    </note>
+                    <idno type="institution">https://www.wikidata.org/wiki/Q6722000</idno>
+                    <dissemination type="wikidata" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>Requête SPARQL sur Wikidata pour voir le nombre d'œuvres (musée ou
+                                localisation) de la collection qui ont une notice Wikidata, hors
+                                évènements.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="wikimedia" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>requête SPARQL sur Wikidata listant toutes les œuvres du musée (musée
+                                ou localisation) qui ont une image, hors évènements, avec leur
+                                titre, une image et leurs types.</p>
+                        </note>
+                    </dissemination>
+                </wikimedia>
+            </org>
+            <org xml:id="muse0344">
+                <orgName xml:lang="en">The Canadian Canoe Museum</orgName>
+                <orgType>museum</orgType>
+                <fields>
+                    <field>history</field>
+                    <field>sciences and technology</field>
+                </fields>
+                <address>
+                    <street><num>910</num>Monaghan Rd</street>
+                    <settlement>Peterborough</settlement>
+                    <postCode>K9J 5K4</postCode>
+                    <region>Muskoka-Kawarthas</region>
+                    <country>Canada</country>
+                </address>
+                <demographics/>
+                <accessibility>
+                    <admission>paid</admission>
+                </accessibility>
+                <online>
+                    <education>https://canoemuseum.ca/learn/canoe-stories/</education>
+                </online>
+                <desc xml:lang="en" type="collections" when="2026-11">
+                    <p>Founded on the collection of the late Professor Kirk Wipper and established
+                        in Peterborough, Ontario, in 1997, The Canadian Canoe Museum cares for more
+                        than 600 canoes, kayaks and paddled watercraft from across the country,
+                        representing many of the major watercraft traditions of Canada and the
+                        world. Over 100 are on display in the Exhibition Hall, and more than 500 are
+                        housed in the Collection Hall. The watercraft cover six construction types
+                        (wood and canvas, all wood, bark, dugout, composite, and skin on frame). The
+                        collection also includes over 550 paddles, a significant number of
+                        small-scale models, an archival collection (photographs, postcards and canoe
+                        manufacturing history), a reference library and a rare books collection. In
+                        2013, the Senate declared the museum and its collection a cultural asset of
+                        national significance. The museum prioritizes access to collections and
+                        cultural belongings for Indigenous Peoples and rightsholders. Access to the
+                        library and archives is by request to the curatorial team.</p>
+                    <idno>https://canoemuseum.ca/exhibits/collection/</idno>
+                </desc>
+                <desc xml:lang="fr" type="collections" when="2026-11">
+                    <p>Fondé à partir de la collection du regretté professeur Kirk Wipper et établi
+                        à Peterborough, en Ontario, en 1997, The Canadian Canoe Museum conserve plus
+                        de 600 canots, kayaks et embarcations à pagaie provenant de l'ensemble du
+                        pays, qui représentent plusieurs des grandes traditions d'embarcations du
+                        Canada et du monde. Plus de 100 d'entre elles sont présentées dans la salle
+                        d'exposition, et plus de 500 sont conservées dans la salle des collections.
+                        Les embarcations relèvent de six modes de construction (bois et toile, tout
+                        bois, écorce, pirogue monoxyle, matériaux composites et peau tendue sur
+                        armature). La collection comprend aussi plus de 550 pagaies, un nombre
+                        important de maquettes, un fonds d'archives (photographies, cartes postales
+                        et documents sur l'histoire de la fabrication de canots), une bibliothèque
+                        de référence et une collection de livres rares. En 2013, le Sénat a déclaré
+                        le musée et sa collection bien culturel d'importance nationale. Le musée
+                        accorde la priorité à l'accès des peuples autochtones et des titulaires de
+                        droits autochtones aux collections et à leurs biens culturels. La
+                        consultation de la bibliothèque et des archives se fait sur demande auprès
+                        de l'équipe de conservation.</p>
+                    <idno>https://canoemuseum.ca/exhibits/collection/</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-11-29">
+                    <p>The Canadian Canoe Museum does not offer its collection online. Its website
+                        provides no information on the copyright status of the collection, nor on
+                        the conditions for reproducing or reusing images of its objects. Images of
+                        the collection published on the website carry only photo credits. The museum
+                        announces a Photography Policy focused on protection and privacy, whose full
+                        version had not yet been published at the time of consultation.</p>
+                    <idno>https://canoemuseum.ca/exhibits/collection/</idno>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-11-29">
+                    <p>The Canadian Canoe Museum ne propose pas sa collection en ligne. Son site ne
+                        donne aucune information sur le statut juridique de la collection, ni sur
+                        les conditions de reproduction ou de réutilisation des images de ses objets.
+                        Les images de la collection publiées sur le site sont seulement accompagnées
+                        de crédits photographiques. Le musée annonce une politique de photographie
+                        axée sur la protection et la vie privée, dont la version complète n'était
+                        pas encore publiée au moment de la consultation.</p>
+                    <idno>https://canoemuseum.ca/exhibits/collection/</idno>
+                </desc>
+                <availability when="2026-11">
+                    <scope>Les données ne sont pas éligibles</scope>
+                    <dissemination type="collectionsOnline">
+                        <volume>220</volume>
+                        <note>
+                            <p>Le musée présente la collection en ligne comme une base de données en
+                                cours d'élaboration, enrichie en continu en collaboration avec des
+                                expert·es et des gardien·nes du savoir, dont certaines notices
+                                peuvent être incomplètes. Des renseignements supplémentaires peuvent
+                                être demandés par courriel à collections@canoemuseum.ca. Aucune
+                                licence ni mention de droits n'est indiquée pour les notices ou les
+                                images. Le musée inscrit sa collection en ligne dans les normes
+                                publiées en 2022 par l'Association des musées canadiens pour la mise
+                                en œuvre de la Déclaration des Nations Unies sur les droits des
+                                peuples autochtones (DNUDPA), qui reconnaissent la souveraineté
+                                intellectuelle des peuples autochtones sur le matériel créé par eux
+                                ou à leur sujet. Il s'engage à donner aux titulaires de droits
+                                autochtones l'accès à leurs biens culturels, sur place dans ses
+                                réserves accessibles et au moyen de la collection en ligne. Un
+                                avertissement précise que les titres et descriptions historiques,
+                                conservés pour préserver leur contexte d'origine, peuvent comporter
+                                un langage, des références culturelles et des stéréotypes dépassés,
+                                offensants ou préjudiciables.</p>
+                        </note>
+                        <idno>https://canoemuseum.catalogaccess.com/home/?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=canadian%20canoe%20museum</idno>
+                    </dissemination>
+                    <dissemination type="openData">
+                        <note>
+                            <p>Aucun jeu de données ouvert identifié à ce jour</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="api">
+                        <note>
+                            <p>pas d'API identifiée à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="flickrCommons">
+                        <note>
+                            <p>Aucune présence sur FlickrCommons</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="iiif">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Pas de manifeste IIIF identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="git">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Aucun dépôt GitHub institutionnel identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="artefactsCanada">
+                        <volume>9</volume>
+                        <note>
+                            <p>9 fiches versées dans Artefacts Canada, dont 9 accompagnées d'images
+                                (novembre 2026).</p>
+                        </note>
+                        <idno>https://app.pch.gc.ca/application/artefacts_hum/liste_list.app?in=The+Canadian+Canoe+Museum&amp;t=0&amp;lang=fr</idno>
+                        <idno>https://app.pch.gc.ca/application/artefacts_hum/liste_list.app?in=The+Canadian+Canoe+Museum&amp;t=1&amp;lang=fr</idno>
+                    </dissemination>
+                </availability>
+                <wikimedia>
+                    <note>
+                        <p>Institution identifiée sur Wikidata</p>
+                    </note>
+                    <idno type="institution">https://www.wikidata.org/wiki/Q1032050</idno>
+                    <dissemination type="wikidata" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>Requête SPARQL sur Wikidata pour voir le nombre d'œuvres (musée ou
+                                localisation) de la collection qui ont une notice Wikidata, hors
+                                évènements.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="wikimedia" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>requête SPARQL sur Wikidata listant toutes les œuvres du musée (musée
+                                ou localisation) qui ont une image, hors évènements, avec leur
+                                titre, une image et leurs types.</p>
+                        </note>
+                        <idno type="institution"
+                            >https://commons.wikimedia.org/wiki/Category:Canadian_Canoe_Museum</idno>
+                    </dissemination>
+                </wikimedia>
+            </org>
+            <org xml:id="muse1263">
+                <orgName xml:lang="en">The Kitchener-Waterloo Art Gallery</orgName>
+                <acronym xml:lang="en">KWAG</acronym>
+                <orgType>gallery</orgType>
+                <fields>
+                    <field>fine arts</field>
+                </fields>
+                <address>
+                    <street><num>101</num>Queen St N</street>
+                    <settlement>Kitchener</settlement>
+                    <postCode>N2H 6P7</postCode>
+                    <region>Kitchener-Waterloo-Barrie</region>
+                    <country>Canada</country>
+                </address>
+                <demographics/>
+                <accessibility>
+                    <admission>free</admission>
+                </accessibility>
+                <online>
+                    <exhibitions>https://kwag.ca/upcoming-exhibitions</exhibitions>
+                </online>
+                <desc xml:lang="en" type="collections" when="2026-11">
+                    <p>The Kitchener-Waterloo Art Gallery's Permanent Collection was established in
+                        1957 with an initial accession of twelve drawings by eleven contemporary
+                        Canadian artists. It has since grown to over 4,300 works in a variety of
+                        media, including paintings, prints, drawings, sculpture, photography and
+                        video.</p>
+                    <idno>https://kwag.ca/</idno>
+                </desc>
+                <desc xml:lang="fr" when="2026-11" type="collections">
+                    <p>La collection permanente du Kitchener-Waterloo Art Gallery a été constituée
+                        en 1957 avec une première acquisition de douze dessins réalisés par onze
+                        artistes canadien·nes contemporain·es. Elle compte aujourd'hui plus de 4 300
+                        œuvres sur des supports variés, dont des peintures, des estampes, des
+                        dessins, des sculptures, des photographies et des vidéos.</p>
+                    <idno>https://kwag.ca/</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-11">
+                    <p>No online collection could be found for the Kitchener-Waterloo Art Gallery.
+                        Its Permanent Collection page refers to browsing collection records, but the
+                        link was not working at the time of consultation. The gallery provides no
+                        policy on the copyright status of its collection, nor on the conditions for
+                        reproducing or reusing images of its works.</p>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-11">
+                    <p>Aucune collection en ligne n'a pu être repérée pour le Kitchener-Waterloo Art
+                        Gallery. Sa page sur la collection permanente renvoie à la consultation des
+                        notices, mais le lien ne fonctionnait pas au moment de la consultation. Le
+                        musée ne présente aucune politique sur le statut juridique de sa collection,
+                        ni sur les conditions de reproduction ou de réutilisation des images de ses
+                        œuvres.</p>
+                </desc>
+                <availability when="2026-11">
+                    <scope>Les données ne sont pas éligibles</scope>
+                    <dissemination type="collectionsOnline">
+                        <volume>1217</volume>
+                        <!-- le site des collections en ligne du musée n'est pas accessible. Ce volume est issu du jeu de données du RCIP et date de 2023 -->
+                        <note>
+                            <p>La collection en ligne du Kitchener-Waterloo Art Gallery n'est plus
+                                accessible : le lien de la page sur la collection permanente ne
+                                fonctionnait pas au moment de la consultation (29 novembre 2026). Le
+                                site des collections reste documenté par des captures de la Wayback
+                                Machine d'Internet Archive, dont la plus récente date du 25 mars
+                                2023.</p>
+                        </note>
+                        <idno>http://gallery.kwag.ca/</idno>
+                        <idno>https://web.archive.org/web/20230325005210/http://gallery.kwag.ca/objects-1/portfolio?records=20&amp;query=Portfolios%20%3D%20%2263%22&amp;sort=0</idno>
+                    </dissemination>
+                    <dissemination type="openData">
+                        <note>
+                            <p>Aucun jeu de données ouvert identifié à ce jour</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="api">
+                        <note>
+                            <p>pas d'API identifiée à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="flickrCommons">
+                        <note>
+                            <p>Aucune présence sur FlickrCommons</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="iiif">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Pas de manifeste IIIF identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="git">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Aucun dépôt GitHub institutionnel identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="artefactsCanada">
+                        <volume>0</volume>
+                    </dissemination>
+                </availability>
+                <wikimedia>
+                    <note>
+                        <p>Institution identifiée sur Wikidata</p>
+                    </note>
+                    <idno type="institution">https://www.wikidata.org/wiki/Q59535112</idno>
+                    <dissemination type="wikidata" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>Requête SPARQL sur Wikidata pour voir le nombre d'œuvres (musée ou
+                                localisation) de la collection qui ont une notice Wikidata, hors
+                                évènements.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="wikimedia" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>requête SPARQL sur Wikidata listant toutes les œuvres du musée (musée
+                                ou localisation) qui ont une image, hors évènements, avec leur
+                                titre, une image et leurs types.</p>
+                        </note>
+                    </dissemination>
+                </wikimedia>
+            </org>
+            <org xml:id="muse1255">
+                <orgName xml:lang="en">Art Gallery Of Guelph</orgName>
+                <acronym xml:lang="en">AGG</acronym>
+                <orgType>gallery</orgType>
+                <fields>
+                    <field>fine arts</field>
+                </fields>
+                <address>
+                    <street><num>358</num>Gordon Street</street>
+                    <settlement>Guelph</settlement>
+                    <postCode>N1G 1Y1</postCode>
+                    <region>Kitchener-Waterloo-Barrie</region>
+                    <country>Canada</country>
+                </address>
+                <demographics/>
+                <accessibility>
+                    <admission>free</admission>
+                </accessibility>
+                <online>
+                    <exhibitions>https://artgalleryofguelph.ca/exhibitions/#current</exhibitions>
+                    <specialized>https://artgalleryofguelph.ca/agg-digital/</specialized>
+                </online>
+                <desc xml:lang="en" type="collections" when="2026-11">
+                    <p>The Art Gallery of Guelph, formerly the Macdonald Stewart Art Centre
+                        (1978-2014), stewards collections of over 9,000 works, including Canadian
+                        and international contemporary and historical art, significant First
+                        Nations, Métis and Inuit collections, and public sculpture. These holdings
+                        comprise the Art Gallery of Guelph Collection, the Macdonald Stewart Art
+                        Centre Collection and the University of Guelph Collection, whose origins
+                        date back to 1926, when the Ontario Agricultural College purchased Tom
+                        Thomson's painting The Drive. The gallery also maintains the Donald Forster
+                        Sculpture Park, established in 1983 and described as the largest sculpture
+                        park at a public gallery in Canada, with about forty works by artists from
+                        across the country.</p>
+                    <idno>https://guelph.emuseum.com/</idno>
+                </desc>
+                <desc xml:lang="fr" type="collections" when="2026-11">
+                    <p>L'Art Gallery of Guelph, anciennement le Macdonald Stewart Art Centre
+                        (1978-2014), conserve des collections de plus de 9 000 œuvres, dont de l'art
+                        canadien et international contemporain et historique, d'importantes
+                        collections d'art des Premières Nations, des Métis et des Inuit, ainsi que
+                        des sculptures publiques. Ces fonds réunissent l'Art Gallery of Guelph
+                        Collection, la Macdonald Stewart Art Centre Collection et la University of
+                        Guelph Collection, dont l'origine remonte à 1926, année où l'Ontario
+                        Agricultural College a acheté le tableau The Drive de Tom Thomson. Le musée
+                        gère aussi le Donald Forster Sculpture Park, créé en 1983 et présenté comme
+                        le plus grand parc de sculptures d'un musée d'art public au Canada, qui
+                        réunit une quarantaine d'œuvres d'artistes de partout au pays.</p>
+                    <idno>https://guelph.emuseum.com/</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-11-29">
+                    <p>The Art Gallery of Guelph provides access to its collections through an
+                        online catalogue (eMuseum), but provides no policy on the copyright status
+                        of its collections, nor on the conditions for reproducing or reusing images
+                        of its works. Catalogue records display a credit line identifying the donor
+                        and the holding collection, without any rights statement, licence or terms
+                        of use.</p>
+                    <idno>https://guelph.emuseum.com/objects/images</idno>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-11-29">
+                    <p>L'Art Gallery of Guelph donne accès à ses collections au moyen d'un catalogue
+                        en ligne (eMuseum), mais ne présente aucune politique sur le statut
+                        juridique de ses collections, ni sur les conditions de reproduction ou de
+                        réutilisation des images de ses œuvres. Les notices du catalogue affichent
+                        une mention de crédit qui identifie le donateur ou la donatrice et la
+                        collection de rattachement, sans mention de droits, licence ni conditions
+                        d'utilisation.</p>
+                    <idno>https://guelph.emuseum.com/objects/images</idno>
+                </desc>
+                <availability when="2026-11">
+                    <scope>Les données ne sont pas éligibles</scope>
+                    <dissemination type="collectionsOnline">
+                        <volume>10999</volume>
+                        <idno>https://guelph.emuseum.com/objects/images</idno>
+                    </dissemination>
+                    <dissemination type="openData">
+                        <note>
+                            <p>Aucun jeu de données ouvert identifié à ce jour</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="api">
+                        <note>
+                            <p>pas d'API identifiée à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="flickrCommons">
+                        <note>
+                            <p>Aucune présence sur FlickrCommons</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="iiif">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Pas de manifeste IIIF identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="git">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Aucun dépôt GitHub institutionnel identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="artefactsCanada">
+                        <volume>0</volume>
+                    </dissemination>
+                </availability>
+                <wikimedia>
+                    <note>
+                        <p>Institution identifiée sur Wikidata</p>
+                    </note>
+                    <idno type="institution">https://www.wikidata.org/wiki/Q15960871</idno>
+                    <dissemination type="wikidata" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>Requête SPARQL sur Wikidata pour voir le nombre d'œuvres (musée ou
+                                localisation) de la collection qui ont une notice Wikidata, hors
+                                évènements.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="wikimedia" when="2026-11-29">
+                        <volume>0</volume>
+                        <note>
+                            <p>requête SPARQL sur Wikidata listant toutes les œuvres du musée (musée
+                                ou localisation) qui ont une image, hors évènements, avec leur
+                                titre, une image et leurs types.</p>
+                        </note>
+                        <idno type="institution">https://commons.wikimedia.org/wiki/Category:Art_Gallery_of_Guelph</idno>
                     </dissemination>
                 </wikimedia>
             </org>
