@@ -7094,6 +7094,289 @@
                     </note>
                 </wikimedia>
             </org>
+            <org xml:id="muse1286">
+                <orgName xml:lang="en">Royal Tyrrell Museum Of Palaeontology</orgName>
+                <acronym xml:lang="en">RTMP</acronym>
+                <orgType>museum</orgType>
+                <fields>
+                    <field>natural sciences</field>
+                </fields>
+                <address>
+                    <street><num>1500</num>N Dinosaur Trail</street>
+                    <settlement>Drumheller</settlement>
+                    <postCode>T0J 0Y0</postCode>
+                    <region>Camrose-Drumheller</region>
+                    <country>Canada</country>
+                </address>
+                <demographics/>
+                <accessibility>
+                    <admission>paid</admission>
+                </accessibility>
+                <online>
+                    <exhibitions>https://www.tyrrellmuseum.com/whats_on/exhibits</exhibitions>
+                </online>
+                <desc type="collection" xml:lang="en" when="2026-12">
+                    <p>The Royal Tyrrell Museum of Palaeontology is an official designated
+                        repository for fossils collected in the Province of Alberta. Its collection
+                        contains more than 180,000 individual specimens and bulk lots, including
+                        over 350 holotypes, with more than 2,000 specimens added each year on
+                        average. It consists mainly of fossils, with smaller numbers of geological
+                        specimens and a small reference collection of extant specimens. All
+                        continents and major geological intervals are represented, but most of the
+                        collection comes from the Mesozoic of western Canada, particularly Alberta,
+                        with significant holdings of Cretaceous vertebrates from Dinosaur Provincial
+                        Park, Triassic marine fishes and reptiles and Middle Cambrian Burgess Shale
+                        invertebrates from British Columbia.</p>
+                    <idno>https://rtmp.emuseum.com/collections</idno>
+                    <idno>https://www.tyrrellmuseum.com/research/collections</idno>
+                </desc>
+                <desc type="collection" xml:lang="fr" when="2026-12">
+                    <p>Le Royal Tyrrell Museum of Palaeontology est un dépôt officiel désigné pour
+                        les fossiles recueillis en Alberta. Sa collection compte plus de 180 000
+                        spécimens et lots de spécimens, dont plus de 350 holotypes, et s'enrichit en
+                        moyenne de plus de 2 000 spécimens par année. Elle se compose surtout de
+                        fossiles, mais comprend aussi des spécimens géologiques et une petite
+                        collection de référence de spécimens actuels. Tous les continents et les
+                        grandes périodes géologiques y sont représentés, mais l'essentiel provient
+                        du Mésozoïque de l'Ouest canadien, en particulier de l'Alberta. Parmi les
+                        fonds importants figurent des vertébrés du Crétacé du parc provincial
+                        Dinosaur, des poissons et reptiles marins du Trias et des invertébrés du
+                        Cambrien moyen des schistes de Burgess, en Colombie-Britannique.</p>
+                    <idno>https://rtmp.emuseum.com/collections</idno>
+                    <idno>https://www.tyrrellmuseum.com/research/collections</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-12">
+                    <p>The Royal Tyrrell Museum does not publish terms of use or an open licence for
+                        its website or online collection. The website carries a general copyright
+                        notice in the name of the Museum. The online collection (eMuseum) states
+                        that some images cannot be displayed for copyright reasons.</p>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-12">
+                    <p>Le Royal Tyrrell Museum ne publie ni conditions d'utilisation ni licence
+                        ouverte pour son site ou sa collection en ligne. La collection en ligne
+                        (eMuseum) précise que certaines images ne peuvent être affichées pour des
+                        raisons de droit d'auteur.</p>
+                </desc>
+                <availability when="2026-11">
+                    <scope>Les données ne sont pas éligibles</scope>
+                    <dissemination type="collectionsOnline">
+                        <volume>186315</volume>
+                        <idno>https://rtmp.emuseum.com/objects/list/</idno>
+                    </dissemination>
+                    <dissemination type="openData">
+                        <note>
+                            <p>Aucun jeu de données ouvert identifié à ce jour</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="api">
+                        <note>
+                            <p>pas d'API identifiée à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="flickrCommons">
+                        <note>
+                            <p>Pas de versement dans flickrCommons</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="iiif">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Pas de manifeste IIIF identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="git">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Aucun dépôt GitHub institutionnel identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="artefactsCanada">
+                        <volume>0</volume>
+                    </dissemination>
+                </availability>
+                <wikimedia>
+                    <note>
+                        <p>Institution identifiée sur Wikidata</p>
+                    </note>
+                    <idno type="institution">https://www.wikidata.org/wiki/Q1472318</idno>
+                    <dissemination type="wikidata" when="2026-12-01">
+                        <volume>2</volume>
+                        <note>
+                            <p>Requête SPARQL sur Wikidata pour voir le nombre d'œuvres (musée ou
+                                localisation) de la collection qui ont une notice Wikidata, hors
+                                évènements.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="wikimedia" when="2026-12-01">
+                        <volume>2</volume>
+                        <note>
+                            <p>requête SPARQL sur Wikidata listant toutes les œuvres du musée (musée
+                                ou localisation) qui ont une image, hors évènements, avec leur
+                                titre, une image et leurs types.</p>
+                        </note>
+                        <idno type="institution"
+                            >https://commons.wikimedia.org/wiki/Category:Royal_Tyrrell_Museum_of_Palaeontology</idno>
+                        <idno type="collections"
+                            >https://commons.wikimedia.org/wiki/Category:Collections_of_the_Royal_Tyrrell_Museum</idno>
+                    </dissemination>
+                </wikimedia>
+            </org>
+            <org xml:id="muse0349">
+                <orgName xml:lang="en">Glenbow - Alberta Institute</orgName>
+                <orgType>museum</orgType>
+                <fields>
+                    <field>archeology</field>
+                    <field>decorative arts and design</field>
+                    <field>ethnography</field>
+                    <field>fine arts</field>
+                    <field>history</field>
+                    <field>military</field>
+                    <field>natural sciences</field>
+                    <field>sciences and technology</field>
+                </fields>
+                <address>
+                    <street><num>130</num>9th Avenue SW</street>
+                    <settlement>Calgary</settlement>
+                    <postCode>T2P 3H9</postCode>
+                    <region>Calgary</region>
+                    <country>Canada</country>
+                </address>
+                <demographics/>
+                <accessibility>
+                    <admission>free</admission>
+                </accessibility>
+                <online>
+                    <exhibitions>https://glenbow.org/exhibitions-collections/upcoming-exhibitions/</exhibitions>
+                    <education>https://glenbow.org/learning-engagement/school-programs/digital-learning-activities/</education>
+                </online>
+                <desc type="collection" xml:lang="en" when="2026-12">
+                    <p>Glenbow's collection holds more than 250,000 artworks, objects and
+                        belongings, most of them donated. It includes over 30,000 artworks
+                        (painting, sculpture, photography, prints and drawings), two-thirds of them
+                        by Canadian artists, as well as cultural history (decorative arts, fashion
+                        and textiles), military history (mainly Canadian, with an emphasis on
+                        southern Alberta), Indigenous belongings from Northwestern Plains Nations,
+                        Métis, Inuit and Northwest Coast communities, and world cultures from
+                        Africa, the Americas, Oceania and Asia. Until the museum reopens, a
+                        temporary moratorium applies to new acquisitions, outgoing loans and
+                        collections visits, with case-by-case exemptions, notably to connect
+                        Indigenous communities with their belongings.</p>
+                    <idno>https://glenbow.org/exhibitions-collections/collections/</idno>
+                </desc>
+                <desc type="collection" xml:lang="fr" when="2026-12">
+                    <p>La collection du Glenbow compte plus de 250 000 œuvres, objets et biens
+                        culturels, provenant en majorité de dons. Elle comprend plus de 30 000
+                        œuvres d'art (peinture, sculpture, photographie, estampe et dessin), dont
+                        les deux tiers sont d'artistes canadien·nes, ainsi que des fonds d'histoire
+                        culturelle (arts décoratifs, mode et textiles), d'histoire militaire
+                        (surtout canadienne, avec un accent sur le sud de l'Alberta), des biens
+                        autochtones des Nations des Plaines du Nord-Ouest, des Métis, des Inuit et
+                        des communautés de la côte nord-ouest, et des collections de cultures du
+                        monde (Afrique, Amériques, Océanie et Asie). Jusqu'à la réouverture du
+                        musée, un moratoire temporaire s'applique aux acquisitions, aux prêts
+                        sortants et aux visites de collections. Des exceptions sont possibles au cas
+                        par cas, notamment pour relier des communautés autochtones à leurs
+                        biens.</p>
+                    <idno>https://glenbow.org/exhibitions-collections/collections/</idno>
+                </desc>
+                <desc type="copyright" xml:lang="en" when="2026-12">
+                    <p>Glenbow's terms of use (last updated April 2007) state that copyright in the
+                        works on its website remains with Glenbow or other copyright owners. Content
+                        is available for non-commercial, private and educational use only.
+                        Downloaded material must not be modified, must retain its copyright notices
+                        and must acknowledge the source. All other uses require written permission,
+                        granted case by case at Glenbow's discretion (copyright@glenbow.org).
+                        Third-party works may not be copied or downloaded without the rights
+                        holder's prior permission. No open licence is stated.</p>
+                    <idno>https://www.glenbow.org/terms-of-use/</idno>
+                </desc>
+                <desc type="copyright" xml:lang="fr" when="2026-12">
+                    <p>Les conditions d'utilisation du Glenbow (dernière mise à jour en avril 2007)
+                        précisent que le droit d'auteur sur les œuvres présentées sur son site
+                        appartient au Glenbow ou aux autres titulaires. Le contenu est offert pour
+                        un usage non commercial, privé et éducatif seulement. Le matériel téléchargé
+                        ne doit pas être modifié, doit conserver ses mentions de droits et doit
+                        citer sa source. Tout autre usage requiert une autorisation écrite, accordée
+                        au cas par cas à la discrétion du Glenbow (copyright@glenbow.org). Les
+                        œuvres de tiers ne peuvent être copiées ni téléchargées sans l'autorisation
+                        préalable du titulaire. Aucune licence ouverte n'est indiquée.</p>
+                    <idno>https://www.glenbow.org/terms-of-use/</idno>
+                </desc>
+                <availability when="2026-11">
+                    <scope>Les données ne sont pas éligibles</scope>
+                    <dissemination type="collectionsOnline">
+                        <volume>0</volume>
+                        <note>
+                            <p>Le Glenbow n'offre plus de base de données de collections en ligne.
+                                Une recherche dans les collections existait sur son ancien site
+                                (ww2.glenbow.org/search/collectionsSearch.aspx). Elle est documentée
+                                ici par une capture de l'Internet Archive datée du 7 septembre 2019.
+                                Cette recherche n'est plus accessible, et la page Collections
+                                actuelle ne renvoie vers aucun catalogue en ligne.</p>
+                        </note>
+                        <idno>https://web.archive.org/web/20190907062018/http://ww2.glenbow.org/search/collectionsSearch.aspx</idno>
+                    </dissemination>
+                    <dissemination type="openData">
+                        <note>
+                            <p>Aucun jeu de données ouvert identifié à ce jour</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="api">
+                        <note>
+                            <p>pas d'API identifiée à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="flickrCommons">
+                        <note>
+                            <p>Pas de versement dans flickrCommons</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="iiif">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Pas de manifeste IIIF identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="git">
+                        <note>
+                            <p>Non disponible</p>
+                            <p>Aucun dépôt GitHub institutionnel identifié à ce jour.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="artefactsCanada">
+                        <volume>94808</volume>
+                        <note>
+                            <p>94808 enregistrements dont 1 avec une photographie</p>
+                        </note>
+                        <idno>https://app.pch.gc.ca/application/artefacts_hum/liste_list.app?in=Glenbow-Alberta+Institute%2C+Glenbow+Museum&amp;t=0&amp;lang=fr</idno>
+                        <idno>https://app.pch.gc.ca/application/artefacts_hum/liste_list.app?in=Glenbow-Alberta+Institute%2C+Glenbow+Museum&amp;t=1&amp;lang=fr</idno>
+                    </dissemination>
+                </availability>
+                <wikimedia>
+                    <note>
+                        <p>Institution identifiée sur Wikidata</p>
+                    </note>
+                    <idno type="institution">https://www.wikidata.org/wiki/Q1530896</idno>
+                    <dissemination type="wikidata" when="2026-12-01">
+                        <volume>5</volume>
+                        <note>
+                            <p>Requête SPARQL sur Wikidata pour voir le nombre d'œuvres (musée ou
+                                localisation) de la collection qui ont une notice Wikidata, hors
+                                évènements.</p>
+                        </note>
+                    </dissemination>
+                    <dissemination type="wikimedia" when="2026-12-01">
+                        <volume>2</volume>
+                        <note>
+                            <p>requête SPARQL sur Wikidata listant toutes les œuvres du musée (musée
+                                ou localisation) qui ont une image, hors évènements, avec leur
+                                titre, une image et leurs types.</p>
+                        </note>
+                        <idno type="institution">https://commons.wikimedia.org/wiki/Category:Glenbow_Museum</idno>
+                        <idno type="collections">https://commons.wikimedia.org/wiki/Category:Collections_of_the_Glenbow_Museum</idno>
+                    </dissemination>
+                </wikimedia>
+            </org>
         </listOrg>
     </body>
 </museumscan>
